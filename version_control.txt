@@ -1,0 +1,1 @@
+version control matters because it  tracks every change, enables team collaboration, allows reverting to previous versions, and reduces errors
